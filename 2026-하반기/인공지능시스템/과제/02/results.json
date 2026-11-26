@@ -1,0 +1,21 @@
+{
+  "mode": "baseline",
+  "epochs": 2,
+  "batchSize": 8,
+  "trainSize": 1024,
+  "testSize": 2048,
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 1.1945832967758179,
+      "accuracy": 0.5888671875
+    },
+    {
+      "epoch": 2,
+      "loss": 0.39075639843940735,
+      "accuracy": 0.8779296875
+    }
+  ],
+  "correct": 1726,
+  "testAccuracy": 0.8427734375
+}
