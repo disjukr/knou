@@ -111,7 +111,7 @@
 #let head = luma(245)
 
 #item("2. 12강의 CNN을 이용한 MNIST 필기 숫자 인식 실습 프로그램을 배치 정규화를 적용하여 수정하고, 실행 결과를 비교해 보라. (50점)", [
-  (12강의 TensorFlow 실습 노트북을 TypeScript와 blaten으로 옮겨 구현했습니다.)
+  (12강의 TensorFlow 실습 노트북을 TypeScript와 #link("https://github.com/disjukr/blaten")[blaten]으로 옮겨 구현했습니다.)
 
   #subsection("모델 구조")
 
